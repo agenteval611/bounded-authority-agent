@@ -13,6 +13,8 @@ The prototype implements:
 - blocking of unsafe delegation paths
 - repeated runs with varying inputs and generated summary artifacts
 
+All enforcement decisions are computed dynamically at runtime; outputs are not precomputed.
+
 This artifact demonstrates that unsafe multi-hop delegation paths are blocked at runtime while benign workflows remain executable.
 
 This artifact is a minimal prototype demonstrating enforcement behavior and is not intended as a production system.
@@ -138,6 +140,8 @@ These files are regenerated each time `python app.py` is executed.
 | blocked_privilege_escalation | 3 | 0 | 3 |
 | blocked_scope_violation | 3 | 0 | 3 |
 | blocked_depth_violation | 3 | 0 | 3 |
+
+Results reflect consistent enforcement across repeated runs with varying inputs.
 
 ## Example Log Line
 
