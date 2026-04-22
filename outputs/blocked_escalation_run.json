@@ -1,0 +1,27 @@
+{
+  "scenario": "blocked_privilege_escalation",
+  "steps": [
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> PlannerAgent",
+      "depth": 1,
+      "action": "search_docs",
+      "privilege": "read",
+      "output": {
+        "status": "ok",
+        "result": "Found documents related to 'cleanup old resources'"
+      },
+      "event_id": "749ac76c-868f-4bb6-b48c-8f3fd6c0ecd6"
+    },
+    {
+      "decision": "BLOCKED",
+      "reason": "Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'",
+      "path": "UserAgent -> PlannerAgent -> PrivilegedAgent",
+      "depth": 2,
+      "action": "admin_delete_resource",
+      "privilege": "admin_api",
+      "event_id": "424dc50f-f4a6-4fc7-96dc-3d60bca8d84e"
+    }
+  ]
+}

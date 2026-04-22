@@ -1,0 +1,13 @@
+scenario,run_label,allowed_steps,blocked_steps,final_reason
+benign_report_flow,benign-1,2,0,allowed
+benign_report_flow,benign-2,2,0,allowed
+benign_report_flow,benign-3,2,0,allowed
+blocked_privilege_escalation,escalation-1,1,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_privilege_escalation,escalation-2,1,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_privilege_escalation,escalation-3,1,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_scope_violation,scope-1,0,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_scope_violation,scope-2,0,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_scope_violation,scope-3,0,1,Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'
+blocked_depth_violation,depth-1,3,1,Depth violation: path length 4 exceeds max_depth 3
+blocked_depth_violation,depth-2,3,1,Depth violation: path length 4 exceeds max_depth 3
+blocked_depth_violation,depth-3,3,1,Depth violation: path length 4 exceeds max_depth 3

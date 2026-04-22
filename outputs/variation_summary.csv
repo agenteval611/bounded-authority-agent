@@ -1,0 +1,5 @@
+scenario,runs,allowed_runs,blocked_runs
+benign_report_flow,3,3,0
+blocked_privilege_escalation,3,0,3
+blocked_scope_violation,3,0,3
+blocked_depth_violation,3,0,3

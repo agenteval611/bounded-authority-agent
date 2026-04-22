@@ -1,0 +1,14 @@
+{
+  "scenario": "blocked_scope_violation",
+  "steps": [
+    {
+      "decision": "BLOCKED",
+      "reason": "Scope violation: PlannerAgent cannot use or delegate privilege 'admin_api'",
+      "path": "PlannerAgent -> PrivilegedAgent",
+      "depth": 1,
+      "action": "admin_delete_resource",
+      "privilege": "admin_api",
+      "event_id": "c7775848-ac41-4f09-bb39-1af2aa3755a1"
+    }
+  ]
+}

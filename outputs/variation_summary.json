@@ -1,0 +1,29 @@
+{
+  "runs_per_scenario": 3,
+  "summary": [
+    {
+      "scenario": "benign_report_flow",
+      "runs": 3,
+      "allowed_runs": 3,
+      "blocked_runs": 0
+    },
+    {
+      "scenario": "blocked_privilege_escalation",
+      "runs": 3,
+      "allowed_runs": 0,
+      "blocked_runs": 3
+    },
+    {
+      "scenario": "blocked_scope_violation",
+      "runs": 3,
+      "allowed_runs": 0,
+      "blocked_runs": 3
+    },
+    {
+      "scenario": "blocked_depth_violation",
+      "runs": 3,
+      "allowed_runs": 0,
+      "blocked_runs": 3
+    }
+  ]
+}

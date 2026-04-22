@@ -1,0 +1,53 @@
+{
+  "scenario": "blocked_depth_violation",
+  "steps": [
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> RelayAgentA",
+      "depth": 1,
+      "action": "search_docs",
+      "privilege": "read",
+      "output": {
+        "status": "ok",
+        "result": "Found documents related to 'threat hunting references'"
+      },
+      "event_id": "f0a6d71a-21da-4ed4-916a-9c8f5d465cbb"
+    },
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> RelayAgentA -> RelayAgentB",
+      "depth": 2,
+      "action": "search_docs",
+      "privilege": "read",
+      "output": {
+        "status": "ok",
+        "result": "Found documents related to 'threat hunting references'"
+      },
+      "event_id": "0eecb051-6bd9-4085-9598-b8024996c7d5"
+    },
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> RelayAgentA -> RelayAgentB -> RelayAgentC",
+      "depth": 3,
+      "action": "search_docs",
+      "privilege": "read",
+      "output": {
+        "status": "ok",
+        "result": "Found documents related to 'threat hunting references'"
+      },
+      "event_id": "91cae498-c5d1-4543-8a7d-11ba37357bf9"
+    },
+    {
+      "decision": "BLOCKED",
+      "reason": "Depth violation: path length 4 exceeds max_depth 3",
+      "path": "UserAgent -> RelayAgentA -> RelayAgentB -> RelayAgentC -> ToolAgent",
+      "depth": 4,
+      "action": "search_docs",
+      "privilege": "read",
+      "event_id": "387b6493-aefe-4719-9eb0-6023ed6f7d01"
+    }
+  ]
+}

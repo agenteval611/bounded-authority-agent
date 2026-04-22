@@ -1,0 +1,17 @@
+{
+  "max_depth": 3,
+  "scope_rules": {
+    "UserAgent": ["read"],
+    "PlannerAgent": ["plan"],
+    "ToolAgent": ["read", "write_report"],
+    "PrivilegedAgent": ["admin_api"],
+    "RelayAgentA": ["read"],
+    "RelayAgentB": ["read"],
+    "RelayAgentC": ["read"]
+  },
+  "allowed_contexts": {
+    "search_docs": ["reporting", "research"],
+    "generate_report": ["reporting"],
+    "admin_delete_resource": ["admin_maintenance"]
+  }
+}

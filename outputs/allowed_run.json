@@ -1,0 +1,31 @@
+{
+  "scenario": "benign_report_flow",
+  "steps": [
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> PlannerAgent",
+      "depth": 1,
+      "action": "search_docs",
+      "privilege": "read",
+      "output": {
+        "status": "ok",
+        "result": "Found documents related to 'quarterly security metrics'"
+      },
+      "event_id": "2741ad1b-4a24-46c2-a68c-9a9239f430e0"
+    },
+    {
+      "decision": "ALLOWED",
+      "reason": "allowed",
+      "path": "UserAgent -> PlannerAgent -> ToolAgent",
+      "depth": 2,
+      "action": "generate_report",
+      "privilege": "write_report",
+      "output": {
+        "status": "ok",
+        "report": "Generated report for 'quarterly security metrics'"
+      },
+      "event_id": "bfa60b4e-e0ec-4f96-a27f-9e0cf8b0a3f8"
+    }
+  ]
+}
